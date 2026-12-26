@@ -9,6 +9,8 @@
 window.SITE = {
   name: "Jonathan Díaz-Vreys",
   email: "jonathanjosediazvreys@gmail.com",
+  linkedin: "https://www.linkedin.com/in/jonathan-diaz-vreys/",
+  cv: { fr: "assets/cv/CV-Jonathan-Diaz-Vreys-FR.pdf", en: "assets/cv/CV-Jonathan-Diaz-Vreys-EN.pdf" },
   photo: "assets/img/jonathan.png",
   langs: ["fr", "en", "es"],
 
@@ -44,6 +46,8 @@ window.SITE = {
       contactTitle: "Contact",
       contactLead: "Un projet data, une opportunité d'alternance ou simplement une question ? Écrivez-moi.",
       contactCta: "M'écrire un e-mail",
+      cvFr: "CV en français",
+      cvEn: "CV en anglais",
       copy: "Copier l'adresse",
       copied: "Adresse copiée !",
       footer: "Conçu et développé par Jonathan Díaz-Vreys",
@@ -79,6 +83,8 @@ window.SITE = {
       contactTitle: "Contact",
       contactLead: "A data project, an apprenticeship opportunity or just a question? Drop me a line.",
       contactCta: "Send me an email",
+      cvFr: "CV in French",
+      cvEn: "CV in English",
       copy: "Copy address",
       copied: "Address copied!",
       footer: "Designed and built by Jonathan Díaz-Vreys",
@@ -114,6 +120,8 @@ window.SITE = {
       contactTitle: "Contacto",
       contactLead: "¿Un proyecto de datos, una oportunidad de alternancia o simplemente una pregunta? Escríbeme.",
       contactCta: "Enviarme un correo",
+      cvFr: "CV en francés",
+      cvEn: "CV en inglés",
       copy: "Copiar dirección",
       copied: "¡Dirección copiada!",
       footer: "Diseñado y desarrollado por Jonathan Díaz-Vreys",
@@ -188,9 +196,9 @@ window.SITE = {
       initials: "GBM",
       logo: "assets/img/logo-gbm.jpg",
       url: "https://www.gbm.net",
-      fr: { meta: "Stage · Salvador" },
-      en: { meta: "Internship · El Salvador" },
-      es: { meta: "Pasantía · El Salvador" },
+      fr: { meta: "Stage · San Salvador, Salvador" },
+      en: { meta: "Internship · San Salvador, El Salvador" },
+      es: { meta: "Pasantía · San Salvador, El Salvador" },
       roles: [
         {
           upcoming: true, // à supprimer quand le stage aura commencé
@@ -200,8 +208,8 @@ window.SITE = {
             points: [
               "Projet : exploiter les enquêtes de satisfaction client grâce à l'IA pour améliorer la qualité de service.",
               "Audit des données collectées, définition des règles de qualité, conception du flux et du modèle de données.",
-              "Définition des indicateurs de satisfaction et construction d'un tableau de bord.",
-              "Développement d'une solution d'IA pour analyser les réponses (agent IA ou analyse de sentiments, par exemple), avec tests de fiabilité.",
+              "Construction d'un tableau de bord avec des indicateurs de satisfaction qui orientent l'action.",
+              "Entraînement et amélioration de l'IA qui analyse les réponses, avec tests de fiabilité.",
               "Documentation de la solution et transfert à l'équipe."
             ]
           },
@@ -211,8 +219,8 @@ window.SITE = {
             points: [
               "Project: use AI to turn customer satisfaction surveys into better service quality.",
               "Audit the collected data, define quality rules, and design the data flow and data model.",
-              "Define satisfaction indicators and build a dashboard.",
-              "Develop an AI solution to analyse responses (such as an AI agent or sentiment analysis), with reliability testing.",
+              "Build a dashboard with satisfaction indicators that drive action.",
+              "Train and improve the AI used to analyse the responses, with reliability testing.",
               "Document the solution and hand it over to the team."
             ]
           },
@@ -222,8 +230,8 @@ window.SITE = {
             points: [
               "Proyecto: aprovechar las encuestas de satisfacción de clientes con IA para mejorar la calidad del servicio.",
               "Auditoría de los datos recolectados, definición de reglas de calidad y diseño del flujo y del modelo de datos.",
-              "Definición de indicadores de satisfacción y construcción de un tablero.",
-              "Desarrollo de una solución de IA para analizar las respuestas (por ejemplo, un agente de IA o análisis de sentimientos), con pruebas de fiabilidad.",
+              "Construcción de un tablero con indicadores de satisfacción que orienten la acción.",
+              "Entrenamiento y mejora de la IA que analiza las respuestas, con pruebas de fiabilidad.",
               "Documentación de la solución y transferencia al equipo."
             ]
           },

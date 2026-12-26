@@ -152,6 +152,9 @@
     // Contact
     const mail = "mailto:" + S.email;
     $("#email-btn").href = mail;
+    $("#linkedin-btn").href = S.linkedin;
+    $("#cv-fr").href = S.cv.fr;
+    $("#cv-en").href = S.cv.en;
 
     observeReveals();
   }

@@ -354,6 +354,7 @@ img.co-logo { object-fit: cover; background: #fff; padding: 0; }
 .contact .section-title { justify-content: center; }
 .contact-lead { max-width: 560px; margin: 0 auto 1.5rem; color: #cfcdd9; font-size: 1.1rem; }
 .contact-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.contact-links { margin-top: .75rem; }
 .btn {
   display: inline-flex; align-items: center; gap: .55rem;
   padding: .8rem 1.3rem; border-radius: 999px;
