@@ -7,7 +7,7 @@ Site personnel statique (HTML/CSS/JS, aucune dépendance), trilingue FR/EN/ES.
 Tout le texte du site est dans **`js/content.js`** : expériences, formation, projets, compétences, langues, e-mail.
 Modifier ce fichier suffit, la mise en page s'adapte automatiquement.
 
-- Ajouter un projet : copier un bloc dans `projects: [...]`, changer les textes et l'image (`assets/img/`).
+- Modifier le projet SCOT : bloc `featured: {...}` ; légendes du schéma optique dans `ui.*.bench`.
 - Tags multilingues : écrire `"Texte FR / Text EN / Texto ES"`.
 
 ## Voir le site en local

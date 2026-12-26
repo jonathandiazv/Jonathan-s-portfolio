@@ -64,7 +64,6 @@
     $$("#lang-menu [data-lang]").forEach((b) => b.setAttribute("aria-current", String(b.dataset.lang === lang)));
     $("#lang-btn .tip").textContent = t.nav.lang;
     $("#lang-btn").setAttribute("aria-label", t.nav.lang);
-    $("#modal-close").setAttribute("aria-label", t.close);
 
     // À propos
     fill($("#about-text"), S.about[lang].map((p) => h("p", null, p)));
@@ -130,18 +129,6 @@
     link.hidden = !S.featured.link;
     if (S.featured.link) { link.href = S.featured.link; $("span", link).textContent = t.viewCode; }
 
-    // Projets académiques
-    fill($("#project-grid"), S.projects.map((p, i) => {
-      const c = p[lang];
-      return h("button", { class: "project reveal", type: "button", onclick: () => openProject(i) },
-        h("div", { class: "thumb" }, h("img", { src: p.img, alt: "", loading: "lazy" })),
-        h("div", { class: "body" },
-          h("div", { class: "row" }, h("span", { class: "tag" }, c.tag), h("span", null, p.year)),
-          h("h4", null, c.title),
-          h("p", null, c.short),
-          h("span", { class: "more" }, t.readMore + " →")));
-    }));
-
     // Compétences
     const skillRow = (title, text) => h("div", { class: "skill-row reveal" }, h("h3", null, title), h("p", null, text));
     fill($("#skill-grid"), [
@@ -158,24 +145,6 @@
 
     observeReveals();
   }
-
-  /* ---------- Fenêtre projet ---------- */
-  const modal = $("#modal");
-  function openProject(i) {
-    const p = S.projects[i], c = p[lang];
-    fill($("#modal-body"), [
-      h("img", { src: p.img, alt: c.title }),
-      h("div", { class: "content" },
-        h("p", { class: "eyebrow" }, c.tag + " · " + p.year),
-        h("h3", null, c.title),
-        h("ul", { class: "chips small" }, chips(p.tools, lang)),
-        c.sections.map(([title, text]) => [h("h5", null, title), h("p", null, text)]))
-    ]);
-    if (typeof modal.showModal === "function") modal.showModal();
-    else modal.setAttribute("open", "");
-  }
-  $("#modal-close").addEventListener("click", () => modal.close());
-  modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
 
   /* ---------- Apparition au défilement ---------- */
   const revealObs = "IntersectionObserver" in window

@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261226b">
+  <link rel="stylesheet" href="css/styles.css?v=20261226c">
 </head>
 <body>
 
@@ -98,75 +98,7 @@
       <h2 class="section-title"><span class="idx">03</span><span data-i18n="projectsTitle"></span></h2>
 
       <article class="featured reveal" id="featured">
-        <div class="featured-visual">
-          <!-- Banc optique : principe de la strioscopie -->
-          <figure class="bench-wrap">
-            <figcaption class="bench-title" data-bench="title"></figcaption>
-            <svg viewBox="0 0 420 180" class="bench" aria-hidden="true">
-              <defs>
-                <radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffd29d"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
-              </defs>
-              <line class="axis" x1="10" y1="80" x2="412" y2="80"/>
-              <!-- rayons non déviés : convergent sur le couteau -->
-              <g class="rays">
-                <path d="M22 80 L92 40 L268 40 L337 80"/>
-                <path d="M22 80 L92 60 L268 60 L337 80"/>
-                <path d="M22 80 L337 80"/>
-                <path d="M22 80 L92 100 L268 100 L337 80"/>
-                <path d="M22 80 L92 120 L268 120 L337 80"/>
-              </g>
-              <!-- rayon dévié par le défaut : passe au-dessus du couteau -->
-              <path class="dev" d="M180 60 L268 48 L336 68 L388 79"/>
-              <!-- composants -->
-              <circle class="src-glow" cx="20" cy="80" r="14" fill="url(#glow)"/>
-              <circle class="src" cx="20" cy="80" r="4"/>
-              <ellipse class="lens" cx="92" cy="80" rx="5" ry="46"/>
-              <rect class="plate" x="176" y="28" width="8" height="104" rx="1.5"/>
-              <circle class="defect" cx="180" cy="60" r="3.2"/>
-              <ellipse class="lens" cx="268" cy="80" rx="5" ry="46"/>
-              <path class="knife" d="M331 136 L343 136 L343 82 L337 75 L331 82 Z"/>
-              <circle class="flare" cx="337" cy="79" r="5" fill="url(#glow)"/>
-              <rect class="cam" x="388" y="44" width="24" height="72" rx="3"/>
-              <circle class="spot" cx="390" cy="79" r="9" fill="url(#glow)"/>
-              <!-- légendes -->
-              <g class="labels">
-                <text x="20" y="160" data-bench="source"></text>
-                <text x="92" y="160" data-bench="lens"></text>
-                <text x="180" y="160" data-bench="plate"></text>
-                <text x="268" y="160" data-bench="lens"></text>
-                <text x="337" y="160" data-bench="knife"></text>
-                <text x="400" y="160" data-bench="camera"></text>
-              </g>
-            </svg>
-            <ol class="bench-steps">
-              <li data-bench-step="0"></li>
-              <li data-bench-step="1"></li>
-              <li data-bench-step="2"></li>
-            </ol>
-          </figure>
-          <svg viewBox="0 0 320 220" class="scan" aria-hidden="true">
-            <defs>
-              <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0" stop-color="#9fb4ff" stop-opacity=".18"/>
-                <stop offset="1" stop-color="#ff7a59" stop-opacity=".12"/>
-              </linearGradient>
-            </defs>
-            <rect x="30" y="30" width="260" height="160" rx="6" fill="url(#glass)" stroke="currentColor" stroke-opacity=".35"/>
-            <g stroke="currentColor" stroke-opacity=".08">
-              <path d="M30 70h260M30 110h260M30 150h260M82 30v160M134 30v160M186 30v160M238 30v160"/>
-            </g>
-            <g class="defects">
-              <circle cx="96" cy="84" r="3"/><circle cx="210" cy="132" r="2.5"/><circle cx="162" cy="62" r="2"/><circle cx="250" cy="170" r="3"/>
-            </g>
-            <g class="boxes">
-              <rect x="86" y="74" width="20" height="20"/><rect x="200" y="122" width="20" height="20"/>
-              <rect x="152" y="52" width="20" height="20"/><rect x="240" y="160" width="20" height="20"/>
-            </g>
-            <rect class="beam" x="30" y="30" width="3" height="160"/>
-          </svg>
-        </div>
         <div class="featured-body">
-          <p class="eyebrow" data-i18n="featured"></p>
           <h3 data-k="title"></h3>
           <p class="meta" data-k="meta"></p>
           <p data-k="summary"></p>
@@ -177,10 +109,135 @@
             <span></span>
           </a>
         </div>
-      </article>
+        <div class="featured-visual">
+          <div class="bench-views">
+            <!-- 1. Principe : trajets calculés (lentille mince), d'après la figure 2 du dossier SCOT -->
+            <figure class="bench-wrap">
+              <figcaption class="bench-title" data-bench="title"></figcaption>
+              <svg viewBox="0 0 420 196" class="bench" aria-hidden="true">
+                <defs>
+                  <radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffd29d"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
+                </defs>
+                <line class="axis" x1="8" y1="90" x2="412" y2="90"/>
+                <!-- lumière non déviée : focalisée sur la pastille, puis bloquée -->
+                <path class="beam-fill" d="M22 90 L92 48 L270 48 L332 90 L270 132 L92 132 Z"/>
+                <g class="rays">
+                  <path d="M22 90 L92 48 L270 48 L332 90"/>
+                  <path d="M22 90 L92 69 L270 69 L332 90"/>
+                  <path d="M22 90 L332 90"/>
+                  <path d="M22 90 L92 111 L270 111 L332 90"/>
+                  <path d="M22 90 L92 132 L270 132 L332 90"/>
+                </g>
+                <!-- lumière déviée par le défaut : contourne la pastille et forme l'image sur l'écran -->
+                <g class="p2">
+                  <path class="dev-fill" d="M140 68 L270 44 L388 110 L270 124 Z"/>
+                  <path class="dev" d="M140 68 L270 44 L388 110"/>
+                  <path class="dev" d="M140 68 L270 124 L388 110"/>
+                </g>
+                <circle cx="22" cy="90" r="14" fill="url(#glow)"/>
+                <circle class="src" cx="22" cy="90" r="4"/>
+                <ellipse class="lens" cx="92" cy="90" rx="5" ry="50"/>
+                <rect class="plate" x="137" y="40" width="6" height="100" rx="1.5"/>
+                <ellipse class="lens" cx="270" cy="90" rx="6" ry="54"/>
+                <rect class="plate" x="330" y="44" width="4" height="92" rx="1"/>
+                <rect class="stop" x="327" y="83" width="10" height="14" rx="1.5"/>
+                <circle cx="326" cy="90" r="6" fill="url(#glow)"/>
+                <rect class="screen" x="388" y="38" width="7" height="104" rx="1.5"/>
+                <circle class="p2 defect" cx="140" cy="68" r="3.6"/>
+                <circle class="p3" cx="388" cy="110" r="10" fill="url(#glow)"/>
+                <g class="labels">
+                  <text x="26" y="164" data-bench="source"></text>
+                  <text x="92" y="28">L₁</text>
+                  <text x="140" y="164" data-bench="plate"></text>
+                  <text class="p2 hot" x="140" y="28" data-bench="defect"></text>
+                  <text x="270" y="28">L₂</text>
+                  <text x="328" y="164" data-bench="filter"></text>
+                  <text x="390" y="164" data-bench="screen"></text>
+                </g>
+              </svg>
+            </figure>
 
-      <h3 class="sub" data-i18n="academicTitle"></h3>
-      <div class="projects-grid" id="project-grid"></div>
+            <!-- 2. Le même banc vu du dessus, d'après la figure 3 -->
+            <figure class="bench-wrap">
+              <figcaption class="bench-title" data-bench="topTitle"></figcaption>
+              <svg viewBox="0 0 420 196" class="bench" aria-hidden="true">
+                <rect class="table" x="1" y="1" width="418" height="194" rx="8"/>
+                <line class="axis" x1="34" y1="66" x2="388" y2="66"/>
+                <path class="view" d="M187 149 L390 30 L390 102 Z"/>
+                <path class="beam-fill" d="M34 66 L72 49 L156 49 L198 66 L156 83 L72 83 Z"/>
+                <g class="rays">
+                  <path d="M34 66 L72 49 L156 49 L198 66"/>
+                  <path d="M34 66 L198 66"/>
+                  <path d="M34 66 L72 83 L156 83 L198 66"/>
+                </g>
+                <g class="p2">
+                  <path class="dev-fill" d="M105 60 L156 40 L390 94 L156 90 Z"/>
+                  <path class="dev" d="M105 60 L156 40 L390 94"/>
+                  <path class="dev" d="M105 60 L156 90 L390 94"/>
+                </g>
+                <path class="p3 shot" d="M390 94 L187 149"/>
+                <rect class="device" x="9" y="56" width="23" height="20" rx="2.5"/>
+                <circle class="src" cx="34" cy="66" r="3"/>
+                <ellipse class="lens" cx="72" cy="66" rx="4" ry="23"/>
+                <rect class="plate" x="103" y="36" width="4" height="60" rx="1"/>
+                <ellipse class="lens" cx="156" cy="66" rx="5" ry="33"/>
+                <rect class="plate" x="196.500" y="36" width="3" height="60" rx="1"/>
+                <rect class="stop" x="194" y="60" width="8" height="12" rx="1.5"/>
+                <rect class="screen" x="390" y="28" width="6" height="76" rx="1.5"/>
+                <circle class="p2 defect" cx="105" cy="60" r="2.800"/>
+                <circle class="p3" cx="390" cy="94" r="9" fill="url(#glow)"/>
+                <g transform="rotate(-22 187 149)">
+                  <rect class="device" x="150" y="138" width="25" height="22" rx="2.5"/>
+                  <rect class="device light" x="175" y="142" width="11" height="14" rx="1.5"/>
+                </g>
+                <g class="labels">
+                  <text x="28" y="95" data-bench="source"></text>
+                  <text x="72" y="35">L₁</text>
+                  <text x="105" y="114" data-bench="plate"></text>
+                  <text x="156" y="25">L₂</text>
+                  <text x="200" y="25" data-bench="filterShort"></text>
+                  <text x="388" y="20" data-bench="screen"></text>
+                  <text x="112" y="172" data-bench="camera"></text>
+                  <text class="end" x="408" y="184" data-bench="table"></text>
+                </g>
+              </svg>
+            </figure>
+          </div>
+
+          <div class="bench-result">
+            <!-- 3. Ce que la caméra voit : défauts clairs sur fond sombre, puis classés -->
+            <figure class="bench-wrap">
+              <figcaption class="bench-title" data-bench="viewTitle"></figcaption>
+              <svg viewBox="0 0 320 170" class="bench" aria-hidden="true">
+                <defs><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter></defs>
+                <rect class="field" x="1" y="1" width="318" height="168" rx="6"/>
+                <g class="p3 marks">
+                  <path d="M42 84 L66 66 L88 44" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M42 84 L66 66 L88 44" fill="none" stroke="#ffd29d" stroke-width="5" stroke-opacity=".5" filter="url(#soft)"/>
+                  <path d="M150 96 q8 -16 24 -10 q16 4 10 18 q-6 14 -22 10 q-16 -2 -12 -18 Z" fill="#ffd29d" fill-opacity=".75" filter="url(#soft)"/>
+                  <circle cx="256" cy="62" r="11" fill="url(#glow)"/>
+                </g>
+                <g class="p4 boxes">
+                  <rect x="32" y="34" width="66" height="60" rx="2"/>
+                  <rect x="140" y="76" width="56" height="48" rx="2"/>
+                  <rect x="240" y="46" width="32" height="32" rx="2"/>
+                </g>
+                <g class="p4 labels classes">
+                  <text x="65" y="111" data-bench="scratch"></text>
+                  <text x="168" y="141" data-bench="stain"></text>
+                  <text x="256" y="95" data-bench="inclusion"></text>
+                </g>
+              </svg>
+            </figure>
+            <ol class="bench-steps">
+              <li data-bench-step="0"></li>
+              <li data-bench-step="1"></li>
+              <li data-bench-step="2"></li>
+              <li data-bench-step="3"></li>
+            </ol>
+          </div>
+        </div>
+      </article>
     </section>
 
     <!-- SKILLS -->
@@ -244,14 +301,10 @@
   </nav>
 
   <!-- Fenêtre de détail projet -->
-  <dialog class="modal" id="modal">
-    <button class="modal-close" id="modal-close" type="button" aria-label="Fermer">×</button>
-    <div id="modal-body"></div>
-  </dialog>
 
   <noscript><p style="padding:2rem;color:#fff">This site requires JavaScript. Contact: jonathanjosediazvreys@gmail.com</p></noscript>
 
-  <script src="js/content.js?v=20261226b"></script>
-  <script src="js/main.js?v=20261226b"></script>
+  <script src="js/content.js?v=20261226c"></script>
+  <script src="js/main.js?v=20261226c"></script>
 </body>
 </html>
