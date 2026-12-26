@@ -203,7 +203,7 @@ window.SITE = {
         {
           upcoming: true, // à supprimer quand le stage aura commencé
           fr: {
-            role: "Consultant IA",
+            role: "Ingénieur Data & IA",
             when: "Juin 2027 — août 2027",
             points: [
               "Projet : exploiter les enquêtes de satisfaction client grâce à l'IA pour améliorer la qualité de service.",
@@ -214,7 +214,7 @@ window.SITE = {
             ]
           },
           en: {
-            role: "AI Consultant",
+            role: "Data & AI Engineer",
             when: "June 2027 — August 2027",
             points: [
               "Project: use AI to turn customer satisfaction surveys into better service quality.",
@@ -225,7 +225,7 @@ window.SITE = {
             ]
           },
           es: {
-            role: "Consultor de IA",
+            role: "Ingeniero de Datos e IA",
             when: "Junio 2027 — agosto 2027",
             points: [
               "Proyecto: aprovechar las encuestas de satisfacción de clientes con IA para mejorar la calidad del servicio.",
