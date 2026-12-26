@@ -188,43 +188,46 @@ window.SITE = {
       initials: "GBM",
       logo: "assets/img/logo-gbm.jpg",
       url: "https://www.gbm.net",
-      fr: { meta: "Stage · San Salvador, Salvador" },
-      en: { meta: "Internship · San Salvador, El Salvador" },
-      es: { meta: "Pasantía · San Salvador, El Salvador" },
+      fr: { meta: "Stage · Salvador" },
+      en: { meta: "Internship · El Salvador" },
+      es: { meta: "Pasantía · El Salvador" },
       roles: [
         {
-          upcoming: true,
+          upcoming: true, // à supprimer quand le stage aura commencé
           fr: {
             role: "Consultant IA",
-            when: "Juin — août 2027",
+            when: "Juin 2027 — août 2027",
             points: [
-              "Accompagnement de clients d'Amérique centrale dans l'identification et la priorisation de cas d'usage d'IA générative.",
-              "Conception de POC (assistants conversationnels, recherche augmentée sur documents internes) et évaluation de leur valeur métier.",
-              "Analyse de la maturité data des clients : qualité, gouvernance et sécurité des données comme prérequis à l'IA.",
-              "Restitution des recommandations et feuilles de route auprès des équipes métiers et de la direction."
+              "Projet : exploiter les enquêtes de satisfaction client grâce à l'IA pour améliorer la qualité de service.",
+              "Audit des données collectées, définition des règles de qualité, conception du flux et du modèle de données.",
+              "Définition des indicateurs de satisfaction et construction d'un tableau de bord.",
+              "Développement d'une solution d'IA pour analyser les réponses (agent IA ou analyse de sentiments, par exemple), avec tests de fiabilité.",
+              "Documentation de la solution et transfert à l'équipe."
             ]
           },
           en: {
             role: "AI Consultant",
-            when: "June — August 2027",
+            when: "June 2027 — August 2027",
             points: [
-              "Help Central American clients identify and prioritise generative AI use cases.",
-              "Design POCs (conversational assistants, retrieval-augmented search over internal documents) and assess their business value.",
-              "Assess clients' data maturity: data quality, governance and security as prerequisites for AI.",
-              "Present recommendations and roadmaps to business teams and leadership."
+              "Project: use AI to turn customer satisfaction surveys into better service quality.",
+              "Audit the collected data, define quality rules, and design the data flow and data model.",
+              "Define satisfaction indicators and build a dashboard.",
+              "Develop an AI solution to analyse responses (such as an AI agent or sentiment analysis), with reliability testing.",
+              "Document the solution and hand it over to the team."
             ]
           },
           es: {
             role: "Consultor de IA",
-            when: "Junio — agosto 2027",
+            when: "Junio 2027 — agosto 2027",
             points: [
-              "Acompañamiento de clientes de Centroamérica en la identificación y priorización de casos de uso de IA generativa.",
-              "Diseño de POC (asistentes conversacionales, búsqueda aumentada sobre documentos internos) y evaluación de su valor de negocio.",
-              "Análisis de la madurez de datos de los clientes: calidad, gobernanza y seguridad como requisitos previos para la IA.",
-              "Presentación de recomendaciones y hojas de ruta a los equipos de negocio y a la dirección."
+              "Proyecto: aprovechar las encuestas de satisfacción de clientes con IA para mejorar la calidad del servicio.",
+              "Auditoría de los datos recolectados, definición de reglas de calidad y diseño del flujo y del modelo de datos.",
+              "Definición de indicadores de satisfacción y construcción de un tablero.",
+              "Desarrollo de una solución de IA para analizar las respuestas (por ejemplo, un agente de IA o análisis de sentimientos), con pruebas de fiabilidad.",
+              "Documentación de la solución y transferencia al equipo."
             ]
           },
-          skills: ["IA générative / Generative AI / IA generativa", "Conseil / Consulting / Consultoría", "POC", "Gouvernance des données / Data governance / Gobernanza de datos"]
+          skills: ["Intelligence artificielle / Artificial intelligence / Inteligencia artificial", "Qualité des données / Data quality / Calidad de datos", "Modélisation de données / Data modelling / Modelado de datos", "Tableaux de bord / Dashboards / Tableros"]
         }
       ]
     },
