@@ -10,7 +10,9 @@ window.SITE = {
   name: "Jonathan Díaz-Vreys",
   email: "jonathanjosediazvreys@gmail.com",
   linkedin: "https://www.linkedin.com/in/jonathan-diaz-vreys/",
-  cv: { fr: "assets/cv/CV-Jonathan-Diaz-Vreys-FR.pdf", en: "assets/cv/CV-Jonathan-Diaz-Vreys-EN.pdf" },
+  github: "https://github.com/jonathandiazv",
+  // CV proposé selon la langue de la page (pas encore de CV en espagnol : version anglaise)
+  cv: { fr: "assets/cv/CV-Jonathan-Diaz-Vreys-FR.pdf", en: "assets/cv/CV-Jonathan-Diaz-Vreys-EN.pdf", es: "assets/cv/CV-Jonathan-Diaz-Vreys-EN.pdf" },
   photo: "assets/img/jonathan.png",
   langs: ["fr", "en", "es"],
 
@@ -57,12 +59,9 @@ window.SITE = {
       skillsTitle: "Compétences",
       softTitle: "Savoir-être",
       contactTitle: "Contact",
-      contactLead: "Un projet data, une opportunité d'alternance ou simplement une question ? Écrivez-moi.",
-      contactCta: "M'écrire un e-mail",
-      cvFr: "CV en français",
-      cvEn: "CV en anglais",
-      copy: "Copier l'adresse",
-      copied: "Adresse copiée !",
+      contactLead: "Un projet data, une opportunité d'alternance ou simplement une question ?",
+      contactCta: "Écrivez-moi",
+      cvBtn: "Télécharger mon CV",
       footer: "Conçu et développé par Jonathan Díaz-Vreys",
       loading: "chargement · "
     },
@@ -107,34 +106,31 @@ window.SITE = {
       skillsTitle: "Skills",
       softTitle: "Soft skills",
       contactTitle: "Contact",
-      contactLead: "A data project, an apprenticeship opportunity or just a question? Drop me a line.",
-      contactCta: "Send me an email",
-      cvFr: "CV in French",
-      cvEn: "CV in English",
-      copy: "Copy address",
-      copied: "Address copied!",
+      contactLead: "A data project, an apprenticeship opportunity or just a question?",
+      contactCta: "Drop me a line",
+      cvBtn: "Download my CV",
       footer: "Designed and built by Jonathan Díaz-Vreys",
       loading: "loading · "
     },
     es: {
-      role: "Ingeniero de Datos, BI e IA — en alternancia",
-      quote: "«Los datos son las estrellas que guían a las empresas a través del vasto universo de oportunidades.»",
+      role: "Ingeniero de Datos, BI e IA — trabajo y estudio",
+      quote: "«Los datos son las estrellas que guían a las empresas por el inmenso universo de las oportunidades.»",
       scroll: "Descubrir",
-      nav: { home: "Inicio", about: "Sobre mí", journey: "Trayectoria", projects: "Proyecto", skills: "Competencias", contact: "Contacto", lang: "Idioma" },
+      nav: { home: "Inicio", about: "Sobre mí", journey: "Trayectoria", projects: "Proyecto", skills: "Habilidades", contact: "Contacto", lang: "Idioma" },
       aboutTitle: "Sobre mí",
       factsTitle: "En resumen",
       langsTitle: "Idiomas",
       hobbiesTitle: "Más allá de los datos",
       journeyTitle: "Trayectoria",
       workTitle: "Experiencia",
-      eduTitle: "Formación",
+      eduTitle: "Estudios",
       projectsTitle: "Proyecto",
-      skillsLabel: "Competencias",
-      upcoming: "Pasantía próxima",
+      skillsLabel: "Habilidades",
+      upcoming: "Próxima pasantía",
       viewCode: "Ver el proyecto en GitHub",
       bench: {
-        title: "Principio: la estrioscopía",
-        topTitle: "El banco visto desde arriba",
+        title: "Cómo funciona: la estrioscopía",
+        topTitle: "El montaje visto desde arriba",
         viewTitle: "Lo que ve la cámara",
         source: "Fuente",
         plate: "Placa|de vidrio",
@@ -148,21 +144,18 @@ window.SITE = {
         stain: "Mancha",
         inclusion: "Inclusión",
         steps: [
-          "Sin defecto, toda la luz se concentra en el punto opaco: la pantalla queda negra",
-          "Un defecto desvía parte de la luz, que rodea el punto opaco",
-          "El defecto aparece claro sobre fondo negro y la cámara fotografía la pantalla",
-          "La CNN clasifica el defecto: rayón, mancha o inclusión"
+          "Si no hay defecto, el punto opaco bloquea toda la luz y la pantalla queda negra",
+          "Si hay un defecto, una parte de la luz se desvía y pasa al lado del punto opaco",
+          "El defecto se ve brillante sobre fondo negro y la cámara toma la foto",
+          "La red neuronal (CNN) dice qué tipo de defecto es: rayón, mancha o inclusión"
         ]
       },
-      skillsTitle: "Competencias",
-      softTitle: "Habilidades blandas",
+      skillsTitle: "Habilidades",
+      softTitle: "Habilidades personales",
       contactTitle: "Contacto",
-      contactLead: "¿Un proyecto de datos, una oportunidad de alternancia o simplemente una pregunta? Escríbeme.",
-      contactCta: "Enviarme un correo",
-      cvFr: "CV en francés",
-      cvEn: "CV en inglés",
-      copy: "Copiar dirección",
-      copied: "¡Dirección copiada!",
+      contactLead: "¿Tienes un proyecto de datos, una oportunidad de trabajo o una pregunta?",
+      contactCta: "Escríbeme",
+      cvBtn: "Descargar mi CV (en inglés)",
       footer: "Diseñado y desarrollado por Jonathan Díaz-Vreys",
       loading: "cargando · "
     }
@@ -181,9 +174,9 @@ window.SITE = {
       "Raised in El Salvador with Belgian roots and a French-school education, I approach every problem with an analytical and international mindset."
     ],
     es: [
-      "Soy ingeniero en formación apasionado por los datos: diseño arquitecturas y ecosistemas de BI de alto rendimiento, potenciados con IA generativa.",
-      "En alternancia en Grenoble École de Management, construyo los flujos de datos, el data warehouse y un portafolio de más de 75 tableros Power BI, a la vez que lidero la integración de la IA generativa en el ecosistema BI. Paralelamente, curso mi carrera de ingeniería en Télécom Saint-Étienne.",
-      "Crecí en El Salvador, con raíces belgas y una escolaridad en el liceo francés: abordo cada problema con un espíritu analítico y una mirada internacional."
+      "Estudio ingeniería y me apasionan los datos. Diseño arquitecturas de datos y soluciones de BI eficientes, con el apoyo de la IA generativa.",
+      "Trabajo en Grenoble École de Management mientras estudio ingeniería en Télécom Saint-Étienne. Ahí construyo los flujos de datos, el data warehouse y más de 75 tableros en Power BI, y dirijo la integración de la IA generativa en las herramientas de BI.",
+      "Crecí en El Salvador, tengo raíces belgas y estudié en el Liceo Francés. Por eso veo cada problema de forma analítica y con una visión internacional."
     ]
   },
 
@@ -216,7 +209,7 @@ window.SITE = {
     { fr: "Espagnol", en: "Spanish", es: "Español", level: "C2", score: 6 },
     { fr: "Français", en: "French", es: "Francés", level: "C2", score: 6 },
     { fr: "Anglais", en: "English", es: "Inglés", level: "C1", score: 5 },
-    { fr: "Néerlandais", en: "Dutch", es: "Neerlandés", level: "B2", score: 4 },
+    { fr: "Néerlandais", en: "Dutch", es: "Holandés", level: "B2", score: 4 },
     { fr: "Portugais", en: "Portuguese", es: "Portugués", level: "B2", score: 4 }
   ],
 
@@ -267,11 +260,11 @@ window.SITE = {
             role: "Ingeniero de Datos e IA",
             when: "Junio 2027 — agosto 2027",
             points: [
-              "Proyecto: aprovechar las encuestas de satisfacción de clientes con IA para mejorar la calidad del servicio.",
-              "Auditoría de los datos recolectados, definición de reglas de calidad y diseño del flujo y del modelo de datos.",
-              "Construcción de un tablero con indicadores de satisfacción que orienten la acción.",
-              "Entrenamiento y mejora de la IA que analiza las respuestas, con pruebas de fiabilidad.",
-              "Documentación de la solución y transferencia al equipo."
+              "Proyecto: analizar con IA las encuestas de satisfacción de los clientes para mejorar la calidad del servicio.",
+              "Revisar los datos recolectados, definir reglas de calidad y diseñar el flujo y el modelo de datos.",
+              "Crear un tablero con indicadores de satisfacción que ayuden a tomar decisiones.",
+              "Entrenar y mejorar la IA que analiza las respuestas, y comprobar que sea confiable.",
+              "Documentar la solución y entregarla al equipo."
             ]
           },
           skills: ["Intelligence artificielle / Artificial intelligence / Inteligencia artificial", "Qualité des données / Data quality / Calidad de datos", "Modélisation de données / Data modelling / Modelado de datos", "Tableaux de bord / Dashboards / Tableros"]
@@ -285,7 +278,7 @@ window.SITE = {
       url: "https://www.grenoble-em.com",
       fr: { meta: "Alternance · Grenoble, France" },
       en: { meta: "Apprenticeship · Grenoble, France" },
-      es: { meta: "Alternancia · Grenoble, Francia" },
+      es: { meta: "Trabajo y estudio · Grenoble, Francia" },
       roles: [
         {
           fr: {
@@ -310,12 +303,12 @@ window.SITE = {
           },
           es: {
             role: "Data & BI Engineer",
-            when: "Septiembre 2025 — actualidad",
+            when: "Septiembre 2025 — presente",
             points: [
-              "Construcción y automatización de flujos entre HubSpot CRM, ERP, datos maestros y el data warehouse con Semarchy XDI.",
-              "Diseño y modelado de la arquitectura de un nuevo data warehouse.",
-              "Desarrollo, optimización y mantenimiento de más de 75 tableros Power BI que orientan las decisiones estratégicas de más de 350 usuarios internos.",
-              "Líder del estudio comparativo y del POC de IA generativa en el ecosistema BI (Copilot en Fabric, MCP Claude): impacto presupuestario, cumplimiento del RGPD y soberanía de los datos — validación y despliegue de la primera fase."
+              "Creación y automatización de flujos de datos entre HubSpot CRM, los ERP, los datos maestros y el data warehouse con Semarchy XDI.",
+              "Diseño de la arquitectura y del modelo de un nuevo data warehouse.",
+              "Desarrollo, optimización y mantenimiento de más de 75 tableros en Power BI, que más de 350 usuarios internos usan para tomar decisiones estratégicas.",
+              "Responsable del estudio comparativo y de la prueba de concepto de IA generativa para BI (Copilot en Fabric, Claude MCP): costo, cumplimiento del RGPD y soberanía de los datos. La primera fase ya fue aprobada e implementada."
             ]
           },
           skills: ["Semarchy XDI", "HubSpot", "Data warehouse", "Power BI", "Power BI Service", "IA générative / Generative AI / IA generativa"]
@@ -345,10 +338,10 @@ window.SITE = {
             role: "Data & BI Analyst",
             when: "Septiembre 2024 — agosto 2025",
             points: [
-              "Mantenimiento y mejora de los informes BI gestionados por el Data Management Office (Digital Factory).",
-              "Talleres con los equipos de negocio para recoger necesidades y proponer soluciones a medida.",
-              "Desarrollo y prueba de nuevos informes Power BI; creación de reglas de calidad de datos y actualización de KPI.",
-              "Presentación de las novedades en el comité BI mensual."
+              "Mantenimiento y mejora de los reportes de BI del Data Management Office (Digital Factory).",
+              "Reuniones de trabajo con las distintas áreas para entender sus necesidades y proponer soluciones.",
+              "Desarrollo y prueba de nuevos reportes en Power BI, creación de reglas de calidad de datos y actualización de los KPI.",
+              "Presentación de las novedades en el comité mensual de BI."
             ]
           },
           skills: ["Power BI", "SQL", "Modélisation de données / Data modelling / Modelado de datos", "Qualité des données / Data quality / Calidad de datos"]
@@ -362,7 +355,7 @@ window.SITE = {
       url: "https://pvgroup.coop/fr",
       fr: { meta: "Stage · Bruxelles, Belgique" },
       en: { meta: "Internship · Brussels, Belgium" },
-      es: { meta: "Prácticas · Bruselas, Bélgica" },
+      es: { meta: "Pasantía · Bruselas, Bélgica" },
       roles: [
         {
           fr: {
@@ -387,9 +380,9 @@ window.SITE = {
             role: "Data Analyst",
             when: "Abril — junio 2024",
             points: [
-              "Desarrollo de un algoritmo de matching para asociar prospectos con clientes activos.",
-              "Tablero Power BI de seguimiento de la eficacia de las campañas de marketing para optimizar la inversión.",
-              "Análisis ad hoc para la dirección: extracción de datos con SQL y SAS."
+              "Desarrollo de un algoritmo que relaciona clientes potenciales con clientes activos.",
+              "Tablero en Power BI para medir los resultados de las campañas de marketing e invertir mejor.",
+              "Análisis puntuales para la dirección, con datos extraídos en SQL y SAS."
             ]
           },
           skills: ["Power BI", "SQL", "SAS"]
@@ -404,13 +397,13 @@ window.SITE = {
       org: "Télécom Saint-Étienne",
       fr: { title: "Diplôme d'ingénieur — Data engineering (informatique & électronique)", when: "2025 — 2028" },
       en: { title: "Engineering degree — Data engineering (computer science & electronics)", when: "2025 — 2028" },
-      es: { title: "Título de ingeniero — Ingeniería de datos (informática y electrónica)", when: "2025 — 2028" }
+      es: { title: "Ingeniería — Especialidad en datos (informática y electrónica)", when: "2025 — 2028" }
     },
     {
       org: "Université Grenoble Alpes — IUT2",
       fr: { title: "BUT Science des Données — Visualisation et conception d'outils décisionnels", when: "2022 — 2025" },
       en: { title: "Bachelor in Data Science (BUT SD) — Visualisation & decision-support tools", when: "2022 — 2025" },
-      es: { title: "Licenciatura en Ciencia de Datos (BUT SD) — Visualización y herramientas de decisión", when: "2022 — 2025" }
+      es: { title: "Licenciatura en Ciencia de Datos (BUT SD) — Visualización y herramientas para la toma de decisiones", when: "2022 — 2025" }
     },
     {
       org: "Lycée français de San Salvador",
@@ -429,7 +422,7 @@ window.SITE = {
       points: [
         "Direction d'une équipe pluridisciplinaire de 5 apprentis-ingénieurs (photonique, data, software) : budget, planning et feuille de route technique.",
         "Pipeline complet de classification de défauts par réseaux de neurones convolutifs (CNN) en Python, sur une architecture Azure.",
-        "Livraison d'un démonstrateur industriel : acquisition d'images et traitement automatisé en temps réel pour la prise de décision."
+        "Banc optique et architecture Azure opérationnels ; prototype complet prévu en 2027."
       ]
     },
     en: {
@@ -439,17 +432,17 @@ window.SITE = {
       points: [
         "Leading a cross-disciplinary team of 5 apprentice engineers (photonics, data, software): budget, schedule and technical roadmap.",
         "End-to-end defect classification pipeline with convolutional neural networks (CNN) in Python, on an Azure architecture.",
-        "Delivering an industrial demonstrator: image acquisition and real-time automated processing for decision-making."
+        "Optical bench and Azure architecture up and running; full prototype planned for 2027."
       ]
     },
     es: {
       title: "SCOT — Sistema de control óptico con IA",
-      meta: ["Jefe de proyecto y líder técnico de datos · Septiembre 2025 — actualidad", "Patrocinador: Télécom Saint-Étienne"],
-      summary: "Diseño de un sistema de inspección óptica basado en IA para detectar y clasificar automáticamente anomalías microscópicas en placas de vidrio industriales.",
+      meta: ["Jefe de proyecto y responsable técnico de datos · Septiembre 2025 — presente", "Patrocinador: Télécom Saint-Étienne"],
+      summary: "Sistema de inspección óptica con IA que detecta y clasifica automáticamente defectos microscópicos en placas de vidrio industriales.",
       points: [
-        "Dirección de un equipo multidisciplinario de 5 ingenieros en formación (fotónica, datos, software): presupuesto, planificación y hoja de ruta técnica.",
-        "Pipeline completo de clasificación de defectos con redes neuronales convolucionales (CNN) en Python, sobre una arquitectura Azure.",
-        "Entrega de un demostrador industrial: adquisición de imágenes y procesamiento automatizado en tiempo real para la toma de decisiones."
+        "Dirección de un equipo de 5 estudiantes de ingeniería (fotónica, datos y software): presupuesto, calendario y plan técnico.",
+        "Clasificación de defectos de principio a fin con redes neuronales convolucionales (CNN) en Python y Azure.",
+        "El montaje óptico y la arquitectura en Azure ya funcionan; el prototipo completo está previsto para 2027."
       ]
     },
     link: "https://github.com/jonathandiazv/SCOT",

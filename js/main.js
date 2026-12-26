@@ -127,7 +127,7 @@
     $$("[data-bench-step]", fe).forEach((el) => { el.textContent = t.bench.steps[+el.dataset.benchStep]; });
     const link = $("[data-k=link]", fe);
     link.hidden = !S.featured.link;
-    if (S.featured.link) { link.href = S.featured.link; $("span", link).textContent = t.viewCode; }
+    if (S.featured.link) { link.href = S.featured.link; $("span", link).textContent = t.viewCode; link.setAttribute("aria-label", t.viewCode); }
 
     // Compétences
     const skillRow = (title, text) => h("div", { class: "skill-row reveal" }, h("h3", null, title), h("p", null, text));
@@ -137,11 +137,11 @@
     ]);
 
     // Contact
-    const mail = "mailto:" + S.email;
-    $("#email-btn").href = mail;
+    $("#email-link").href = "mailto:" + S.email;
+    $("#email-link").title = S.email;
     $("#linkedin-btn").href = S.linkedin;
-    $("#cv-fr").href = S.cv.fr;
-    $("#cv-en").href = S.cv.en;
+    $("#github-btn").href = S.github;
+    $("#cv-btn").href = S.cv[lang];
 
     observeReveals();
   }
@@ -187,19 +187,6 @@
   });
   document.addEventListener("click", (e) => { if (!e.target.closest(".lang-wrap")) toggleLangMenu(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") toggleLangMenu(false); });
-
-  /* ---------- Copier l'e-mail ---------- */
-  $("#copy-btn").addEventListener("click", async () => {
-    const label = $("#copy-label");
-    try {
-      await navigator.clipboard.writeText(S.email);
-      label.textContent = S.ui[lang].copied;
-    } catch (e) {
-      window.location.href = "mailto:" + S.email;
-      return;
-    }
-    setTimeout(() => { label.textContent = S.ui[lang].copy; }, 2000);
-  });
 
   $("#year").textContent = new Date().getFullYear();
 
