@@ -275,4 +275,20 @@
   if (video.readyState >= 2) finish();
   video.addEventListener("loadeddata", finish, { once: true });
   setTimeout(finish, 2500); // filet de sécurité : l'affiche (poster) prend le relais si la vidéo tarde
+
+  /* Certains téléphones refusent la lecture automatique (mode économie d'énergie, par ex.).
+     On laisse alors l'affiche en fond, sans bouton lecture, et on relance au premier toucher. */
+  const showVideo = () => video.classList.toggle("playing", !video.paused);
+  const playVideo = () => {
+    if (!video.paused) return;
+    const p = video.play();
+    if (p) p.catch(() => { /* refusé : on réessaiera au prochain toucher */ });
+  };
+  video.muted = true;
+  video.addEventListener("playing", showVideo);
+  video.addEventListener("pause", showVideo);
+  ["touchend", "click", "keydown"].forEach((ev) => document.addEventListener(ev, playVideo, { passive: true }));
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) playVideo(); });
+  if (video.readyState >= 3) showVideo();
+  playVideo();
 })();
